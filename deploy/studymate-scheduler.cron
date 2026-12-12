@@ -1,0 +1,7 @@
+# StudyMate AI - Production Crontab Entries (install via: crontab -e)
+# 1. Run Laravel Scheduler every minute (executes study:generate-notifications every 15 minutes)
+* * * * * cd /var/www/studymate-ai/backend && php artisan schedule:run >> /dev/null 2>&1
+
+# 2. Run encrypted/restricted MySQL backup daily at 02:30 UTC
+30 2 * * * /var/www/studymate-ai/deploy/backup-db.sh >> /var/log/studymate-backup.log 2>&1
+
