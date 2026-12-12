@@ -1,0 +1,7 @@
+backend/**/*.php linguist-language=PHP
+
+backend/vendor/** linguist-vendored
+frontend/node_modules/** linguist-vendored
+
+frontend/dist/** linguist-generated
+frontend/build/** linguist-generated
